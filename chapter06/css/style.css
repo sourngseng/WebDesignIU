@@ -1,0 +1,32 @@
+/* Web Design - Chapter 6 - Margin */
+:root {
+    --primary-color: #140381;
+    --secondary-color: #f2f2f2;
+    --border-color: #ccc;
+    --border-radius: 5px;
+    --padding: 10px;
+    --font-size: 2rem;
+    --margin: 20px;
+}
+
+header {
+    margin: 20px;
+    padding: 10px;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+    border: 3px solid #ccc;
+}
+h1 {
+    font-size: var(--font-size);
+    color: var(--primary-color);
+    margin-bottom: var(--margin);
+}
+p {
+    font-size: var;
+    margin: var(--margin);
+    padding: var(--padding);
+    background-color: var(--secondary-color);
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-color);
+}
+
